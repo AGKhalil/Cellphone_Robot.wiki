@@ -1,0 +1,22 @@
+myRobot is broken down into seven classes: TaskActivity, NavigationService, LocationHelper, IOIOClass, IncomingSms, DataParser, and SocialPost. The classes work together in tandem to achieve full functionality for the app. The flow chart shown in Figure 1 provides an overview of how the classes interact with one another and the lifecycle of the app. 
+
+When an SMS is received, the code is triggered to start navigating. The SMS should include a location’s name, which could be a building, a street, etc. The robot will use this SMS to file a request to Google Directions API obtaining a navigation route from the robot’s current GPS location to the destination. The route returned by Google is converted to an array of Location points. The robot takes the next point from its location, finds its bearing to that point, and then reacts accordingly. Based on the bearing, the robot would rotate clockwise, anticlockwise, or move forwards. To allow the robot to obtain its location and provide accurate results, this entire cycle occurs every four seconds. In the future, this cycle will be optimized and the NavigationService will be called more frequently to allow the robot to move seamlessly.
+
+In this segment of the wiki, each class will be described as well as the methods within. Code snippets will be shown and explained; however, although these snippets are enough to guide the reader into replicating the app from scratch, it is recommended to also look at the original code itself. Furthermore, before proceeding any further with the report it is highly recommended to look at the code flow chart in Figure 1, because even though each class is individually explained, the overall interaction between the classes is only fully understood through the flowchart.
+
+<p align="center">
+<img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/CodeFlowChart.png">
+</p>
+<p align="center">
+Figure 1: myRobot flowchart
+</p>
+
+## [Code Setup]
+This section includes the different tasks that had to be done prior to creating any of the classes used in this app. Without these preparations, none of these classes will function. This section discusses the app dependencies and android manifest.
+
+[Code Setup]: https://github.com/AGKhalil/Cellphone_Robot/wiki/Code-Setup
+
+## [TaskActivity]
+TaskActivity is the app's Main Activity. Here the app's view is set up, an instance of IOIOClass is created and controlled, NavigationService is called, the picture is taken, and is uploaded to Twitter. This is the app's main hub. The instance of the IOIOClass represents the robot itself, by controlling this instance, the activity controls the actual robot’s movements. NavigationService is the service class responsible for obtaining all the GPS coordinates and routes needed to move the robot. 
+
+[TaskActivity]: https://github.com/AGKhalil/Cellphone_Robot/wiki/TaskActivity
