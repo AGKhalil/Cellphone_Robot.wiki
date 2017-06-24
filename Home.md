@@ -3,11 +3,20 @@ Welcome to the Cellphone_Robot and the myRobot wiki! In this wiki you will find 
 The app in discussion here is called myRobot.
 
 ## User Documentation
-### Starters
+### External Resources
+#### Hardware
 * [IOIO Wiki] - Much of this project depends heavily on the IOIO OTG board. It is what allows the cellphone to access and control the robot.
+* [Starter Robot Kit] - The first robot built and tested; developed by Makeblock. 
+
+[IOIO Wiki]: https://github.com/ytai/ioio/wiki
+[Starter Robot Kit]: http://www.makeblock.com/starter-robot-kit
+
+#### Software
 * [Google Directions API] - The GPS information used for navigation within myRobot is obtained from this API.
 * [Android Studio] - This is the IDE currently being used for the project.
 
-[IOIO Wiki]: https://github.com/ytai/ioio/wiki
 [Google Directions API]: https://developers.google.com/maps/documentation/directions/
 [Android Studio]: https://developer.android.com/studio/index.html
+
+### Documentation
+* Lily - This is the documentation for the first robot built, which is called Lily. This documentation explains how everything is assembled and connected.
