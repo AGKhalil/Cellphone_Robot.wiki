@@ -76,7 +76,6 @@ This method sets up the entire app, from the different intents that will be issu
     }
 ```
 
-
 ### `BroadcastReciever()`
 This BroadcastReceiver starts when an intent is sent from NavigationActivity to TaskActivity. It is responsible for receiving the data sent from NavigationActivity. As shown in the code snippet below, the robot stops after 150ms when the robot is turning and after 3s when the robot is going forward.
 
@@ -128,7 +127,6 @@ private BroadcastReceiver broadcastReceiver = new BroadcastReceiver() {
         }
     };
 ```
-
 
 ### Lifecycle Methods
 These methods ensure that the app’s lifecycle doesn’t get messed up due to interruptions from the phone. They ensure that if the user leaves the app and returns, or if the user receives an email or a phone call, the app won’t crash.
@@ -182,7 +180,6 @@ These methods ensure that the app’s lifecycle doesn’t get messed up due to i
         registerReceiver(broadcastReceiver, new IntentFilter(NavigationService.BROADCAST_ACTION));
     }
 ```
-
 
 ### `updateUI()`
 This method is where the commands are issued to move the robot. The intent passed to this method is from NavigationService, which contains two parameters, direction and distance. Direction is used to orient the robot and move it in the correct direction. Distance is the distance between the robot and its final destination, it is used to stop the robot when it is 5m away from the target and take a picture.
@@ -239,7 +236,6 @@ private void updateUI(Intent intent) {
     }
 ```
 
-
 ### `onVideoRecorded()`
 This method must be included for CameraFragmentResultListener to be implemented.  This method would be used if the goal is to record a video.
 
@@ -249,7 +245,6 @@ This method must be included for CameraFragmentResultListener to be implemented.
         Toast.makeText(this, "Video", Toast.LENGTH_SHORT).show();
     }
 ```
-
 
 ### `onPhotoTaken()`
 This method is triggered when a picture is taken. Here the picture is uploaded to Twitter.
@@ -272,7 +267,6 @@ This method is triggered when a picture is taken. Here the picture is uploaded t
     }
 ```
 
-
 ### `onRecieverEvent`
 This class receives the SMS sent by the EventBus triggered by IncomingSms. It is important to note that this is not a method, but a class.
 
@@ -290,7 +284,6 @@ static class OnReceiverEvent {
     }
 ```
 
-
 ### `onSmsRecieved()`
 This method is triggered when TaskActivity receives the SMS. Here the NavigationService is started.
 
@@ -305,7 +298,6 @@ This method is triggered when TaskActivity receives the SMS. Here the Navigation
         }
     }
 ```
-
 
 ### `callNavigationService()`
 This is the method that starts the NavigationService by filing the mIntent when called.
