@@ -11,7 +11,7 @@ Figure 1: LocationHelper flowchart
 This class communicates with Google Api to retrieve its GPS location. Therefore, it has three implementations as follows.
 
 ```java
-class LocationHelper implements
+    class LocationHelper implements
         GoogleApiClient.OnConnectionFailedListener,
         GoogleApiClient.ConnectionCallbacks,
         LocationListener{
@@ -21,7 +21,7 @@ class LocationHelper implements
 Below are the public variables defined in this class.
 
 ```java
-GoogleApiClient mGoogleApiClient;  // This is the API client that interacts with the Google API.
+    GoogleApiClient mGoogleApiClient;  // This is the API client that interacts with the Google API.
     LatLng currentLocationLatLng;  // This variable stores the current location as a LatLng.
     double currentLocationLat;  // This is the current location latitude.
     double currentLocationLng;  // This is the current location longitude.
@@ -33,7 +33,7 @@ GoogleApiClient mGoogleApiClient;  // This is the API client that interacts with
 Constructor used to create an instance of LocationHelper and pass to it the NavigationService context.
 
 ```java
-LocationHelper(Context c){
+    LocationHelper(Context c){
         LocationHelper.c = c;
     }
 ```
@@ -43,7 +43,7 @@ LocationHelper(Context c){
 This method checks for permission and then builds the GoogleApiClient.
 
 ```java
-void startLocationServices() {
+    void startLocationServices() {
         Log.d(TAG, "startLocationServices");
         // This IF block checks for permission and then builds the Google API client.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
@@ -62,7 +62,7 @@ void startLocationServices() {
 This method files for a location request. It specifies the priority as high accuracy and uses ACCESS_FINE_LOCATION for best results. It also sets the time interval after which another location request will be filed.
 
 ```java
-private static void initLocation(LocationListener listener, GoogleApiClient apiClient) {
+    private static void initLocation(LocationListener listener, GoogleApiClient apiClient) {
 
         Log.d(TAG, "initLocation");
         LocationRequest mLocationRequest = LocationRequest.create();
@@ -83,7 +83,7 @@ private static void initLocation(LocationListener listener, GoogleApiClient apiC
 This method builds the Google Api Client and establishes the listener.
 
 ```java
-private synchronized void buildGoogleApiClient() {
+    private synchronized void buildGoogleApiClient() {
         mGoogleApiClient = new GoogleApiClient.Builder(c)
                 .addConnectionCallbacks(this)
                 .addOnConnectionFailedListener(this)
@@ -97,7 +97,7 @@ private synchronized void buildGoogleApiClient() {
 This method is called when a connection to the Google API is established. The LocationHelper is called to start the current location requests.
 
 ```java
-@Override
+    @Override
     public void onConnected(@Nullable Bundle bundle) {
         initLocation(this,
                 mGoogleApiClient);
@@ -108,7 +108,7 @@ This method is called when a connection to the Google API is established. The Lo
 This method is called when a connection to the Google API is suspended. It currently does nothing.
 
 ```java
-@Override
+    @Override
     public void onConnectionSuspended(int i) {
     }
 ```
@@ -117,7 +117,7 @@ This method is called when a connection to the Google API is suspended. It curre
 This method is called when a connection to the Google API has failed. It currently does nothing.
 
 ```java
-@Override
+    @Override
     public void onConnectionFailed(@NonNull ConnectionResult connectionResult) {
     }
 ```
@@ -126,7 +126,7 @@ This method is called when a connection to the Google API has failed. It current
 This method is called when the robot's location changes. This updates all the current location variables.
 
 ```java
-@Override
+    @Override
     public void onLocationChanged(Location location) {
         currentLocationLat = location.getLatitude();
         currentLocationLng = location.getLongitude();
