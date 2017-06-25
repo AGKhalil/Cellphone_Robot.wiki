@@ -21,7 +21,7 @@ public class NavigationService extends Service implements
 These public variables are used throughout the code; hence they are defined here.
 
 ```java
-public Location finalDestination;     // This is the final destination location.
+    public Location finalDestination;     // This is the final destination location.
     public double nextDestinationLat;  // This is the next destination latitude.
     public double nextDestinationLng;  // This is the next destination longitude.
     private static final String TAG = "NavigationService";  // The TAG used for the logcat for
