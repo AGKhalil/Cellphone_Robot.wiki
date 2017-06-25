@@ -11,6 +11,7 @@ In this segment of the wiki, each class will be described as well as the methods
 Figure 1: myRobot flowchart
 </p>
 
+# Code Structure
 ## [Code Setup]
 This section includes the different tasks that had to be done prior to creating any of the classes used in this app. Without these preparations, none of these classes will function. This section discusses the app dependencies and android manifest. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/Code-Setup).
 
@@ -52,3 +53,5 @@ This helper class is used to parse the data retrieved from the Google API and re
 This class is in charge of posting to social media. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/SocialPost).
 
 [SocialPost]: https://github.com/AGKhalil/Cellphone_Robot/wiki/SocialPost
+
+# Uses & Practices
