@@ -52,8 +52,8 @@ public Location finalDestination;     // This is the final destination location.
     private DataParser dataParser = new DataParser(mMessage); // DataParser object
 ```
 
-## Methods & Classes
-### 'onCreate()'
+## Methods
+### `onCreate()`
 This method sets up locationHelper, the sensors, and the intent that gets sent back to TaskActivity.
 
 ```java
@@ -163,7 +163,7 @@ public double calculateDistance(double lat1, double lon1, double lat2, double lo
     }
 ```
 
-### `onBind()'
+### `onBind()`
 This method is necessary for any service class. It is not being used however.
 
 ```java
