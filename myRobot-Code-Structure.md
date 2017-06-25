@@ -29,6 +29,26 @@ It is necessary to note that NavigationService creates its own thread and it kee
 [NavigationService]: https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService
 
 ## [LocationHelper]
-This helper class finds the robot’s current location every 750ms. The location found is returned to the NavigationService for further processing. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/LocationHelper).
+This helper class finds the robot’s current location every 750ms. The location found is returned to the NavigationService for further processing. The way NavigationService receives back the robot's current location is by accessing the public variables of LocationHelper. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/LocationHelper).
 
 [LocationHelper]: https://github.com/AGKhalil/Cellphone_Robot/wiki/LocationHelper
+
+## [IOIOClass]
+This class is responsible for setting up the communication between the phone and the IOIO board. It establishes a loop that keeps sending out information to the board. In this class, all the pins required to control the motors are defined. There is a public setter method in this class that allows an external class to change the motors directions. This method is primarily used by TaskActivity to move the robot. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/IOIOClass).
+
+[IOIOClass]: https://github.com/AGKhalil/Cellphone_Robot/wiki/IOIOClass
+
+## [IncomingSms]
+This class is on the lookout for any incoming SMS messages when the app is on. Once it receives an SMS, it sends the message to TaskActivity through an EventBus. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/IncomingSms).
+
+[IncomingSms]: https://github.com/AGKhalil/Cellphone_Robot/wiki/IncomingSms
+
+## [DataParser]
+This helper class is used to parse the data retrieved from the Google API and returns it to NavigationService as an array list. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/DataParser).
+
+[DataParser]: https://github.com/AGKhalil/Cellphone_Robot/wiki/DataParser
+
+## [SocialPost]
+This class is in charge of posting to social media. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/SocialPost).
+
+[SocialPost]: https://github.com/AGKhalil/Cellphone_Robot/wiki/SocialPost
