@@ -42,7 +42,7 @@ Below is a list of the public variables used in TaskActivity. It is best they ar
 This method sets up the entire app, from the different intents that will be issued throughout its lifecycle to the main XML file that is issued to the user.
 
 ```java
-@Override
+    @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_task); // Sets the XML view file that appears to the user.
@@ -80,7 +80,7 @@ This method sets up the entire app, from the different intents that will be issu
 This BroadcastReceiver starts when an intent is sent from NavigationActivity to TaskActivity. It is responsible for receiving the data sent from NavigationActivity. As shown in the code snippet below, the robot stops after 150ms when the robot is turning and after 3s when the robot is going forward.
 
 ```java
-private BroadcastReceiver broadcastReceiver = new BroadcastReceiver() {
+    private BroadcastReceiver broadcastReceiver = new BroadcastReceiver() {
         @Override
         // onReceive receives the intent from NavigationService
         public void onReceive(Context context, Intent intent) {
@@ -95,7 +95,7 @@ private BroadcastReceiver broadcastReceiver = new BroadcastReceiver() {
 These methods ensure that the app’s lifecycle doesn’t get messed up due to interruptions from the phone. They ensure that if the user leaves the app and returns, or if the user receives an email or a phone call, the app won’t crash.
 
 ```java
-/**
+    /**
      * This method insures the app's lifecycle doesn't get messed up if the app is restarted due to
      * a global event occurring, i.e. the phone's orientation is flipped, an SMS or an email
      * is received, a call is incoming, etc.
@@ -148,7 +148,7 @@ These methods ensure that the app’s lifecycle doesn’t get messed up due to i
 This method is where the commands are issued to move the robot. The intent passed to this method is from NavigationService, which contains two parameters, direction and distance. Direction is used to orient the robot and move it in the correct direction. Distance is the distance between the robot and its final destination, it is used to stop the robot when it is 5m away from the target and take a picture.
 
 ```java
-private void updateUI(Intent intent) {
+    private void updateUI(Intent intent) {
         direction = intent.getFloatExtra("direction", 0.0f); // obtains the direction parameter from
             // the intent passed by NavigationService.
         double distance = intent.getDoubleExtra("distance", 0.0f); // obtains the distance parameter
@@ -203,7 +203,7 @@ private void updateUI(Intent intent) {
 This method must be included for CameraFragmentResultListener to be implemented.  This method would be used if the goal is to record a video.
 
 ```java
-@Override
+    @Override
     public void onVideoRecorded(String filePath) {
         Toast.makeText(this, "Video", Toast.LENGTH_SHORT).show();
     }
@@ -213,7 +213,7 @@ This method must be included for CameraFragmentResultListener to be implemented.
 This method is triggered when a picture is taken. Here the picture is uploaded to Twitter.
 
 ```java
-@Override
+    @Override
     public void onPhotoTaken(byte[] bytes, String filePath) {
         Toast.makeText(this, "Photo: " + bytes.length + filePath, Toast.LENGTH_SHORT).show();
 
@@ -234,7 +234,7 @@ This method is triggered when a picture is taken. Here the picture is uploaded t
 This class receives the SMS sent by the EventBus triggered by IncomingSms. It is important to note that this is not a method, but a class.
 
 ```java
-static class OnReceiverEvent {
+    static class OnReceiverEvent {
         private String smsMessage;
 
         OnReceiverEvent(String sms) {
@@ -251,7 +251,7 @@ static class OnReceiverEvent {
 This method is triggered when TaskActivity receives the SMS. Here the NavigationService is started.
 
 ```java
-@Subscribe
+    @Subscribe
     public void onSmsReceived(OnReceiverEvent event) {
         message = event.getSmsMessage();
 
@@ -266,7 +266,7 @@ This method is triggered when TaskActivity receives the SMS. Here the Navigation
 This is the method that starts the NavigationService by filing the mIntent when called.
 
 ```java
-private void callNavigationService(String message) {
+    private void callNavigationService(String message) {
         mIntent.putExtra("message", message); // The SMS, which is the destination name, is passed
                 // to NavigationService, because it needs it to file the API request.
         Log.d(TAG,"callNavigationService");
