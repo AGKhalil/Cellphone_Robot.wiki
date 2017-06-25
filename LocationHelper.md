@@ -104,7 +104,7 @@ This method is called when a connection to the Google API is suspended. It curre
     }
 ```
 
-## 'onConnectionFailed()'
+## `onConnectionFailed()`
 This method is called when a connection to the Google API has failed. It currently does nothing.
 
 ```java
@@ -113,7 +113,7 @@ This method is called when a connection to the Google API has failed. It current
     }
 ```
 
-## 'onLocationChanged()'
+## `onLocationChanged()`
 This method is called when the robot's location changes. This updates all the current location variables.
 
 ```java
