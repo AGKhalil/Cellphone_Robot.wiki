@@ -27,3 +27,4 @@ This service receives the final destination SMS from TaskActivity, it then uses 
 It is necessary to note that NavigationService creates its own thread and it keeps repeating infinitely every four seconds, until the robot reaches its destination. 
 
 [NavigationService]: https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService
+
