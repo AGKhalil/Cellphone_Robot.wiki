@@ -52,6 +52,9 @@ These public variables are used throughout the code; hence they are defined here
     private DataParser dataParser = new DataParser(mMessage); // DataParser object
 ```
 
+## Constructor
+This class has none.
+
 ## Methods
 ### `onCreate()`
 This method sets up locationHelper, the sensors, and the intent that gets sent back to TaskActivity.
