@@ -29,7 +29,7 @@ GoogleApiClient mGoogleApiClient;  // This is the API client that interacts with
     private static String TAG = "LocationHelper";
 ```
 
-## Methods:
+## Methods
 ## `startLocationServices()`
 This method checks for permission and then builds the GoogleApiClient.
 
