@@ -62,7 +62,7 @@ Below is a list of the public variables used in IOIOClass. It is best they are d
 This constructor is used to create an instance of IOIOClass as well as the helper.
 
 ```java
-IOIOClass(TaskActivity mTheGui) {
+    IOIOClass(TaskActivity mTheGui) {
         helper = new IOIOAndroidApplicationHelper(mTheGui, this);
     }
 ```
@@ -72,7 +72,7 @@ IOIOClass(TaskActivity mTheGui) {
 This method is used to set up all the IOIO pins.
 
 ```java
-@Override
+    @Override
     protected void setup() throws ConnectionLostException, InterruptedException {
         try {
             // Motor DC : Right Forward.
@@ -104,7 +104,7 @@ This method is used to set up all the IOIO pins.
 This method is the loop that keeps sending out commands to the IOIO pins.
 
 ```java
-@Override
+    @Override
     public void loop() throws ConnectionLostException, InterruptedException {
         ioio_.beginBatch();  // Used when multiple pins are commanded at once.
         try {
@@ -144,7 +144,7 @@ This method is the loop that keeps sending out commands to the IOIO pins.
 This method is used to change the motors' directions and speeds based on a string command. This method is publicly accessible by other classes, such as TaskActivity.
 
 ```java
-void setMotion(String direction) {
+    void setMotion(String direction) {
         switch (direction) {
             case FORWARDS:
                 FLeftSpeed = (float) 0.6;
@@ -194,7 +194,7 @@ void setMotion(String direction) {
 This method is necessary for the IOIOLooperProvider implementation.
 
 ```java
-@Override
+    @Override
     public IOIOLooper createIOIOLooper(String connectionType, Object extra) {
         return this;
     }
@@ -204,7 +204,7 @@ This method is necessary for the IOIOLooperProvider implementation.
 This method is used to allow an external class to access the helper to be able to create an instance of the IOIOClass.
 
 ```java
-IOIOAndroidApplicationHelper getIOIOAndroidApplicationHelper() {
+    IOIOAndroidApplicationHelper getIOIOAndroidApplicationHelper() {
         return helper;
     }
 ```
