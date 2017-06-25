@@ -25,7 +25,7 @@ public String message;  // The SMS variable.
 This class has a very basic constructor to allow an instance of it to be created.
 
 ```java
-public IncomingSms () {
+    public IncomingSms () {
     }
 ```
 
@@ -34,7 +34,7 @@ public IncomingSms () {
 This method receives the SMS and sends it to TaskActivity as an EventBus.
 
 ```java
-public void onReceive(Context context, Intent intent) {
+    public void onReceive(Context context, Intent intent) {
         // Retrieves a map of extended data from the intent.
         final Bundle bundle = intent.getExtras();
         try {
