@@ -7,7 +7,7 @@ TaskActivity is the app's Main Activity. Here the app's view is set up, an insta
 Figure 1: TaskActivity flowchart
 </p>
 
-## Extensions and Implementations
+## Extensions & Implementations
 Given that this is the Main Activity, it necessary that it extends AppCompatActivity, which allows the app to use the Support Library. This library allows the app to utilize functionality from earlier or newer versions of the Android platform.
 
 TaskActivity has only one implementation, CameraFragmentResultListener. To use this implementation some methods must be included in the code and overridden; these are: onVideoRecorded() and onPhotoTaken(). The snippet below shows the extensions and implementations used for this class.
@@ -18,7 +18,7 @@ TaskActivity has only one implementation, CameraFragmentResultListener. To use t
 Below is a list of the public variables used in TaskActivity. It is best they are defined in this section as they will be mentioned repeatedly across the code.
 
 ```java
-public String TAG = "TaskActivity";
+    public String TAG = "TaskActivity";
     private Intent mIntent; // The intent that starts the NavigationService.
     public float direction; // The robot's bearing to the next location point.
     public String message;  // The SMS message passed in through the EventBus.
