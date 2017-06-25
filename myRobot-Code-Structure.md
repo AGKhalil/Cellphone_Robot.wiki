@@ -53,5 +53,3 @@ This helper class is used to parse the data retrieved from the Google API and re
 This class is in charge of posting to social media. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/SocialPost).
 
 [SocialPost]: https://github.com/AGKhalil/Cellphone_Robot/wiki/SocialPost
-
-# Uses & Practices
