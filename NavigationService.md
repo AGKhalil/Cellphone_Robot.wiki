@@ -6,7 +6,7 @@ It is necessary to note that NavigationService creates its own thread and it kee
 <img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/NavigationServiceFlowchart.png">
 </p>
 <p align="center">
-Figure 1: NavigationService Flowchart
+Figure 1: NavigationService flowchart
 </p>
 
 ## Extensions & Implementations
