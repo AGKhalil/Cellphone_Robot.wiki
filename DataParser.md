@@ -17,3 +17,44 @@ Below is a list of the two public variables used in this class.
 private static String message;  // Stores the destination location.
 private String routesUrl;  // This is the url that gets filed to the API.
 ```
+
+## Constructor
+Constructor used to create an instance of LocationHelper and pass to it the NavigationService context.
+
+```java
+DataParser(String message){
+        DataParser.message = message;
+    }
+```
+
+## Methods
+### `retrieveData()`
+This method is in charge of creating the url, sending the request to Google Directions API, retrieving the data, parsing it, and converting the data into an array of Location points.
+
+```java
+    ArrayList<Location> retrieveData(LatLng origin, String destinationSms) {
+        // Getting URL to the Google Directions API.
+        String url = getUrl(origin, destinationSms);
+        Log.d("onMapClick", url);
+        ArrayList<Location> pointsArray;
+
+        // Start downloading json data from Google Directions API.
+        try {
+            routesUrl = new FetchUrl().execute(url).get();
+        } catch (InterruptedException | ExecutionException e) {
+            e.printStackTrace();
+        }
+
+        // Invokes the thread for parsing the JSON data.
+        List<List<HashMap<String, String>>> routesList = null;
+        try {
+            routesList = new ParserTask().execute(routesUrl).get();
+        } catch (InterruptedException | ExecutionException e) {
+            e.printStackTrace();
+        }
+
+        pointsArray = positionArray(routesList);  // converts routesList to an array
+        // of locations.
+        return pointsArray;
+    }
+```
