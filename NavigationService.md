@@ -13,7 +13,7 @@ Figure 1: NavigationService flowchart
 NavigationService extends Service, which allows it to be a service class. A service class is a class that once started can run independently from the main activity performing tasks that take a long time, such as downloading content, playing music, etc. In this case, the app is using this service to download and build a navigation route. This class implements SensorEventListener allowing the app to access the inner phone sensors.
 
 ```java
-public class NavigationService extends Service implements
+    public class NavigationService extends Service implements
         SensorEventListener{
 ```
 
@@ -57,7 +57,7 @@ These public variables are used throughout the code; hence they are defined here
 This method sets up locationHelper, the sensors, and the intent that gets sent back to TaskActivity.
 
 ```java
-@Override
+    @Override
     public void onCreate() {
         Log.d(TAG,"onCreate");
         locationHelper.startLocationServices();
@@ -78,7 +78,7 @@ This method sets up locationHelper, the sensors, and the intent that gets sent b
 This method is called when the NavigationService is called from TaskActivity. It finds the intent TaskActivity has filed, obtains the SMS message, and calls startNavigation().
 
 ```java
-public int onStartCommand(Intent intent, int flags, int startId) {
+    public int onStartCommand(Intent intent, int flags, int startId) {
         mMessage = intent.getStringExtra("message");  // Obtains the SMS.
          Log.d(TAG, "onStartCommand: "+mMessage);
         // Creates a new thread upon which NavigationService runs.
@@ -102,7 +102,7 @@ public int onStartCommand(Intent intent, int flags, int startId) {
 This method initiates LocationHelper, which keeps updating NavigationService with the robot's current location. This method then initiates DataParser, which returns the navigation route from Google Directions API. Afterwards, this method uses the compass methods and calculateDistance to obtain the robot's bearing to the next point in its path as well as the robot's distance to its final destination.
 
 ```java
-public void startNavigation(String destinationSms) {
+    public void startNavigation(String destinationSms) {
         if (locationHelper.currentLocationLatLng != null) {
 
             Log.d(TAG, "startNavigation");
@@ -152,7 +152,7 @@ public void startNavigation(String destinationSms) {
 This method calculates the distance between two arbitrary locations.
 
 ```java
-public double calculateDistance(double lat1, double lon1, double lat2, double lon2) {
+    public double calculateDistance(double lat1, double lon1, double lat2, double lon2) {
         double dLat = Math.toRadians(lat2 - lat1);
         double dLon = Math.toRadians(lon2 - lon1);
         double a =
@@ -167,7 +167,7 @@ public double calculateDistance(double lat1, double lon1, double lat2, double lo
 This method is necessary for any service class. It is not being used however.
 
 ```java
-@Nullable
+    @Nullable
     @Override
     public IBinder onBind(Intent intent) {
         return null;
@@ -178,7 +178,7 @@ This method is necessary for any service class. It is not being used however.
 This method is called when the service stops. It disconnects locationHelper.
 
 ```java
-@Override
+    @Override
     public void onDestroy() {
         locationHelper.mGoogleApiClient.disconnect();
         super.onDestroy();
@@ -189,7 +189,7 @@ This method is called when the service stops. It disconnects locationHelper.
 This method starts the compass sensors.
 
 ```java
-public void startCompass() {
+    public void startCompass() {
         sensorManager.registerListener(this, gSensor,
                 SensorManager.SENSOR_DELAY_GAME);
         sensorManager.registerListener(this, mSensor,
@@ -201,7 +201,7 @@ public void startCompass() {
 This method is triggered whenever the compass readings are changed. This method returns the phone's bearing to the next location point in the routes array.
 
 ```java
-@Override
+    @Override
     public void onSensorChanged(SensorEvent event) {
         final float alpha = 0.97f;
 
@@ -255,7 +255,7 @@ This method is triggered whenever the compass readings are changed. This method 
 This method is what calculates the phone's bearing to the next location point. This method is called inside `onSensorChanged()`.
 
 ``` java
-protected double bearing(double startLat, double startLng, double endLat, double endLng) {
+    protected double bearing(double startLat, double startLng, double endLat, double endLng) {
         double latitude1 = Math.toRadians(startLat);
         double latitude2 = Math.toRadians(endLat);
         double longDiff = Math.toRadians(endLng - startLng);
@@ -271,7 +271,7 @@ protected double bearing(double startLat, double startLng, double endLat, double
 This method is necessary for the SensorEventListener implementation. It is not used however.
 
 ```java
-@Override
+    @Override
     public void onAccuracyChanged(Sensor sensor, int accuracy) {
 
     }
