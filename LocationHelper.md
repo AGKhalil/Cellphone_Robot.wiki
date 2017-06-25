@@ -1,4 +1,4 @@
-This helper class finds the robot’s current location every 750ms. The location found is returned to the NavigationService for further processing.
+This helper class finds the robot’s current location every 750ms. The location found is returned to the NavigationService for further processing. The way NavigationService receives back the robot's current location is by accessing the public variables of LocationHelper.
 
 <p align="center">
 <img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/LocationHelperFlowchart.png">
