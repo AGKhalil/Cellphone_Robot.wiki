@@ -12,21 +12,18 @@ Figure 1: myRobot flowchart
 </p>
 
 ## [Code Setup]
-This section includes the different tasks that had to be done prior to creating any of the classes used in this app. Without these preparations, none of these classes will function. This section discusses the app dependencies and android manifest. For more info go to this [page].
+This section includes the different tasks that had to be done prior to creating any of the classes used in this app. Without these preparations, none of these classes will function. This section discusses the app dependencies and android manifest. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/Code-Setup).
 
 [Code Setup]: https://github.com/AGKhalil/Cellphone_Robot/wiki/Code-Setup
-[page]: https://github.com/AGKhalil/Cellphone_Robot/wiki/Code-Setup
 
 ## [TaskActivity]
-TaskActivity is the app's Main Activity. Here the app's view is set up, an instance of IOIOClass is created and controlled, NavigationService is called, the picture is taken, and is uploaded to Twitter. This is the app's main hub. The instance of the IOIOClass represents the robot itself, by controlling this instance, the activity controls the actual robot’s movements. NavigationService is the service class responsible for obtaining all the GPS coordinates and routes needed to move the robot. For more info go to this [page].
+TaskActivity is the app's Main Activity. Here the app's view is set up, an instance of IOIOClass is created and controlled, NavigationService is called, the picture is taken, and is uploaded to Twitter. This is the app's main hub. The instance of the IOIOClass represents the robot itself, by controlling this instance, the activity controls the actual robot’s movements. NavigationService is the service class responsible for obtaining all the GPS coordinates and routes needed to move the robot. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/TaskActivity).
 
 [TaskActivity]: https://github.com/AGKhalil/Cellphone_Robot/wiki/TaskActivity
-[page]: https://github.com/AGKhalil/Cellphone_Robot/wiki/TaskActivity
 
 ## [NavigationService]
 This service receives the final destination SMS from TaskActivity, it then uses the SMS to start LocationHelper. LocationHelper, finds the robot's current location and returns it to NavigationService. Afterwards, the service starts DataParser by passing the current location and final destination to it. DataParser returns the navigation route points to NavigationService. Finally, NavigationService uses the location points to calculate the robot's bearing to the next location point in the route, as well as the distance from the robot to the final destination. Those two pieces of information are then passed back to TaskActivity, which based on, will move the robot accordingly.
  
-It is necessary to note that NavigationService creates its own thread and it keeps repeating infinitely every four seconds, until the robot reaches its destination. For more info go to this [page].
+It is necessary to note that NavigationService creates its own thread and it keeps repeating infinitely every four seconds, until the robot reaches its destination. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService).
 
 [NavigationService]: https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService
-[page]: https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService
