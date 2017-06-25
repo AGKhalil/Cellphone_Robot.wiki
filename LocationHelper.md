@@ -4,7 +4,7 @@ This helper class finds the robot’s current location every 750ms. The location
 <img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/LocationHelperFlowchart.png">
 </p>
 <p align="center">
-Figure 1: myRobot flowchart
+Figure 1: LocationHelper flowchart
 </p>
 
 ## Extensions & Implementations
