@@ -7,4 +7,4 @@ Wiki
     - [SocialPost](https://github.com/AGKhalil/Cellphone_Robot/wiki/SocialPost)
     - [NavigationService](https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService)
     - [LocationHelper](https://github.com/AGKhalil/Cellphone_Robot/wiki/LocationHelper)
- - [DataParser](https://github.com/AGKhalil/Cellphone_Robot/wiki/DataParser)
+    - [DataParser](https://github.com/AGKhalil/Cellphone_Robot/wiki/DataParser)
