@@ -4,7 +4,7 @@ This class is responsible for setting up the communication between the phone and
 <img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/IOIOClassFlowchart.png">
 </p>
 <p align="center">
-Figure 1: IOIOClass flowchart
+IOIOClass flowchart
 </p>
 
 ## Extensions & Implementations
