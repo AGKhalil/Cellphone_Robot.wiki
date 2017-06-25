@@ -1,0 +1,1 @@
+This class is on the lookout for any incoming SMS messages when the app is on. Once it receives an SMS, it sends the message to TaskActivity through an EventBus. 
