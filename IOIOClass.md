@@ -18,7 +18,7 @@ class IOIOClass extends BaseIOIOLooper implements IOIOLooperProvider {
 Below is a list of the public variables used in IOIOClass. It is best they are defined in this section as they will be mentioned repeatedly across the code.
 
 ```java
-// Motor DC : Right Forward.
+    // Motor DC : Right Forward.
     private DigitalOutput INA1F; // L298n In 1
     private DigitalOutput INA2F; // L298n In 2
     private PwmOutput ENAF; // L298n Enable 1
