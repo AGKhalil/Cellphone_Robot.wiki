@@ -4,7 +4,7 @@ TaskActivity is the app's Main Activity. Here the app's view is set up, an insta
 <img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/TaskActivityFlowchart.png" width="400">
 </p>
 <p align="center">
-Figure 1: TaskActivity flowchart
+TaskActivity flowchart
 </p>
 
 ## Extensions & Implementations
