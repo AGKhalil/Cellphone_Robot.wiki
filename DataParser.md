@@ -22,7 +22,7 @@ private String routesUrl;  // This is the url that gets filed to the API.
 Constructor used to create an instance of LocationHelper and pass to it the NavigationService context.
 
 ```java
-DataParser(String message){
+    DataParser(String message){
         DataParser.message = message;
     }
 ```
