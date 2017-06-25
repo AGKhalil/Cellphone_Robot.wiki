@@ -58,6 +58,15 @@ Below is a list of the public variables used in IOIOClass. It is best they are d
             // loop from another class, TaskActivity.
 ```
 
+## Constructor
+This constructor is used to create an instance of IOIOClass as well as the helper.
+
+```java
+IOIOClass(TaskActivity mTheGui) {
+        helper = new IOIOAndroidApplicationHelper(mTheGui, this);
+    }
+```
+
 ## Methods
 ### `setup()`
 This method is used to set up all the IOIO pins.
