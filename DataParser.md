@@ -4,7 +4,7 @@ This helper class is used to parse the data retrieved from the Google API and re
 <img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/DataParserFlowchart.png">
 </p>
 <p align="center">
-Figure 1: DataParser flowchart
+DataParser flowchart
 </p>
 
 ## Extensions & Implementations
