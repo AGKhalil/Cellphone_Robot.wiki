@@ -29,6 +29,15 @@ GoogleApiClient mGoogleApiClient;  // This is the API client that interacts with
     private static String TAG = "LocationHelper";
 ```
 
+## Constructor
+Constructor used to create an instance of LocationHelper and pass to it the NavigationService context.
+
+```java
+LocationHelper(Context c){
+        LocationHelper.c = c;
+    }
+```
+
 ## Methods
 ## `startLocationServices()`
 This method checks for permission and then builds the GoogleApiClient.
