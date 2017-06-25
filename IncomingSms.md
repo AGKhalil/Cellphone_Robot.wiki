@@ -4,7 +4,7 @@ This class is on the lookout for any incoming SMS messages when the app is on. O
 <img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/IncomingSmsFlowchart.png">
 </p>
 <p align="center">
-Figure 1: myRobot flowchart
+myRobot flowchart
 </p>
 
 ## Extensions & Implementations
