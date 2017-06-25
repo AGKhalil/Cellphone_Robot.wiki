@@ -99,7 +99,7 @@ public int onStartCommand(Intent intent, int flags, int startId) {
 ```
 
 ### `startNavigation()`
-This method is what gets everything going. It starts LocationHelper, which returns the robot's current location. Then `startNavigation()` starts DataParser, which returns an array of Location points. Then the next point in the routes array and the final destination point are extracted and passed to `bearing()` and `calculateDistance()`. Both methods return the bearing of the robot to the next point in the routes array and the distance to the final destination, respectively. These pieces of information are broadcast to TaskActivity through an intent. 
+This method initiates LocationHelper, which keeps updating NavigationService with the robot's current location. This method then initiates DataParser, which returns the navigation route from Google Directions API. Afterwards, this method uses the compass methods and calculateDistance to obtain the robot's bearing to the next point in its path as well as the robot's distance to its final destination.
 
 ```java
 public void startNavigation(String destinationSms) {
