@@ -1,7 +1,7 @@
 This class is in charge of posting to social media.
 
 <p align="center">
-<img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/SocialPostFlowChart.png">
+<img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/SocialPostFlowchart.png">
 </p>
 <p align="center">
 SocialPost flowchart
