@@ -22,6 +22,7 @@ The app in discussion here is called myRobot.
 
 ### Documentation
 * [Lily] - This is the documentation for the first robot built, which is called Lily. This documentation explains how everything is assembled and connected.
-* myRobot - This is the android app developed for this project. So far it has only been tested on Lily.
+* [myRobot] - This is the android app developed for this project. So far it has only been tested on Lily.
 
 [Lily]: https://github.com/AGKhalil/Cellphone_Robot/wiki/Lily
+[myRobot]: https://github.com/AGKhalil/Cellphone_Robot/wiki/myRobot-Code-Structure
