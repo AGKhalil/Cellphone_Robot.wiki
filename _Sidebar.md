@@ -1,6 +1,8 @@
 Wiki
 - [Home](https://github.com/AGKhalil/Cellphone_Robot/wiki)
+- [Lily](https://github.com/AGKhalil/Cellphone_Robot/wiki/Lily)
 - [myRobot Code Structure](https://github.com/AGKhalil/Cellphone_Robot/wiki/myRobot-Code-Structure)
+    - [Code Setup](https://github.com/AGKhalil/Cellphone_Robot/wiki/Code-Setup)
     - [TaskActivity](https://github.com/AGKhalil/Cellphone_Robot/wiki/TaskActivity)
     - [IncomingSms](https://github.com/AGKhalil/Cellphone_Robot/wiki/IncomingSms)
     - [IOIOClass](https://github.com/AGKhalil/Cellphone_Robot/wiki/IOIOClass)
