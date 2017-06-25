@@ -27,3 +27,8 @@ This service receives the final destination SMS from TaskActivity, it then uses 
 It is necessary to note that NavigationService creates its own thread and it keeps repeating infinitely every four seconds, until the robot reaches its destination. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService).
 
 [NavigationService]: https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService
+
+## [LocationHelper]
+This helper class finds the robot’s current location every 750ms. The location found is returned to the NavigationService for further processing. For more info go to this [page](https://github.com/AGKhalil/Cellphone_Robot/wiki/LocationHelper).
+
+[LocationHelper]: https://github.com/AGKhalil/Cellphone_Robot/wiki/LocationHelper
