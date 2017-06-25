@@ -37,6 +37,9 @@ Below is a list of the public variables used in TaskActivity. It is best they ar
             // social media.
 ```
 
+## Constructor
+This class has none.
+
 ## Methods and Classes
 ### `onCreate()`
 This method sets up the entire app, from the different intents that will be issued throughout its lifecycle to the main XML file that is issued to the user.
