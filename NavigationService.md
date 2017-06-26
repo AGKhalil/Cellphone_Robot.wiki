@@ -1,3 +1,5 @@
+This class is heavily derived from the following tutorial [Java2s](http://www.java2s.com/Open-Source/Android_Free_Code/Map/sdk/com_esri_android_mapsapp_toolsCompass_java.htm).
+
 This service receives the final destination SMS from TaskActivity, it then uses the SMS to start LocationHelper. LocationHelper, finds the robot's current location and returns it to NavigationService. Afterwards, the service starts DataParser by passing the current location and final destination to it. DataParser returns the navigation route points to NavigationService. Finally, NavigationService uses the location points to calculate the robot's bearing to the next location point in the route, as well as the distance from the robot to the final destination. Those two pieces of information are then passed back to TaskActivity, which based on, will move the robot accordingly.
  
 It is necessary to note that NavigationService creates its own thread and it keeps repeating infinitely every four seconds, until the robot reaches its destination. 
