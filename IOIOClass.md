@@ -1,3 +1,5 @@
+This class is heavily derived from the following tutorial [Ailgorbot](https://github.com/ailgorbot/AilgorRC).
+
 This class is responsible for setting up the communication between the phone and the IOIO board. It establishes a loop that keeps sending out information to the board. In this class, all the pins required to control the motors are defined. There is a public setter method in this class that allows an external class to change the motors directions. This method is primarily used by TaskActivity to move the robot. 
 
 <p align="center">
