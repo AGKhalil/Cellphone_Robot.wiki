@@ -1,3 +1,5 @@
+This class is heavily derived from the following tutorial [Android Tutorial Point](https://www.androidtutorialpoint.com/intermediate/google-maps-draw-path-two-points-using-google-directions-google-map-android-api-v2/).
+
 This helper class is used to parse the data retrieved from the Google API and returns it to NavigationService as an array list.
 
 <p align="center">
