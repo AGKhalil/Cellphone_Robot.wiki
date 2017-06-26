@@ -1,3 +1,5 @@
+This class is heavily derived from the following tutorial [Android Tutorial Point](https://www.androidtutorialpoint.com/intermediate/google-maps-draw-path-two-points-using-google-directions-google-map-android-api-v2/).
+
 This helper class finds the robot’s current location every 750ms. The location found is returned to the NavigationService for further processing. The way NavigationService receives back the robot's current location is by accessing the public variables of LocationHelper.
 
 <p align="center">
