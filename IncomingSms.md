@@ -1,3 +1,5 @@
+This class is heavily derived from the following tutorial [Android Example Developer Blogs](http://androidexample.com/Incomming_SMS_Broadcast_Receiver_-_Android_Example/index.php?view=article_discription&aid=62).
+
 This class is on the lookout for any incoming SMS messages when the app is on. Once it receives an SMS, it sends the message to TaskActivity through an EventBus. 
 
 <p align="center">
