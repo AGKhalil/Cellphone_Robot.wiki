@@ -28,28 +28,32 @@ A Windows Azure Portal Subscription Key (See the picture below, just use one of 
 - `key`: Azure service key
 
 #### Functions:
+#### `translate(message: String, from: Language, to: Language):String` 
 This function translate message from a language to another language.
-- `translate(message: String, from: Language, to: Language):String` 
+- Parameters:
     - `message`(String): String to translate.
     - `from`(Language): input language type (could be found in `public enum Language{...}`)
     - `to`(Language): output language type 
     - return value(String): Translated message.
 
+#### `detect_language(message: String):Language`
 This function detects the language of the input message.
-- `detect_language(message: String):Language`
+- Parameters:
     - `message`(String): String to detect
     - return value(Language): language of the message
 
 
+#### `break_sentence(message: String, from: Language):Array<Int>`
 This function parse the sentence by providing an array of breaking positions.   
-- `break_sentence(message: String, from: Language):Array<Int>`
+- Parameters:
     - `message`(String): String to parse
     - `from`(Language): input language type (could be found in `public enum Language{...}`)
     - return value: an array of breaking positions
     
     
+#### `speak(message: String, language: SpokenDialect)`
 This function uploads the message to server and plays the audio downloaded from the provided URL.  
-- `speak(message: String, language: SpokenDialect)`
+- Parameters:
     - `message`(String): String to parse
     - `language`(SpokenDialect): spoken dialect type (could be found in `public enum SpokenDialect {...}`)
     - return value: NULL
