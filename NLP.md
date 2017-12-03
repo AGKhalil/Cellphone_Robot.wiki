@@ -11,7 +11,7 @@ This function call `initService()` to initiate the service.
 
 
 #### `private fun initService()`
-This function initiates service and configure the language as well as 
+This function initiates service and configures the language as well as 
 the connection between android application and the server.
 
 #### `override fun onStartCommand(intent: Intent?, flags: Int, startId: Int):Int` 
@@ -53,6 +53,6 @@ Slack service.
     
 #### `private fun sendMessage()`
 This function broadcasts the processing result locally and Central Hub
-will get notified of the result. This function is called in `fun sendtoSlack(msg:String, channel:String)`.
+will get notified of the result. This function is called in `private fun onResult(response: AIResponse)`.
 
 
