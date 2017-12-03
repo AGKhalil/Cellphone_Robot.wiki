@@ -88,7 +88,8 @@ mRtmClient.connect();
 
 #### Functions
 
-* `onCreate()` is where you initiate your slack messaging client and 
+* `onCreate()` 
+This function is where you initiate your slack messaging client and 
 register your listener in yout `SlackRealTimeMessagingClient` to all kinds of message types. You are able 
 to extract information received. A sample Kotlin listener is shown below.
 ```Kotlin
@@ -104,6 +105,7 @@ to extract information received. A sample Kotlin listener is shown below.
 ```
 
 * `onStartCommand(intent: Intent?, flags: Int, startId: Int)`
+
 This function would be called to send messages to a certain channel when you do the following in another service
 or activity. 
 ```Kotlin
@@ -114,6 +116,6 @@ val i = Intent(this, SlackService::class.java)
         Log.d(CentralHub.TAG,"Send to slack"+ msg)
         startService(i)
 ```
-    - `msg` is the `String` message you would like to send and 
-    `channel` is the channel ID where the message will be delivered.
+- `msg` is the `String` message you would like to send and 
+- `channel` is the channel ID where the message will be delivered.
     
