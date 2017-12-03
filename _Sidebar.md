@@ -10,3 +10,6 @@ Wiki
     - [NavigationService](https://github.com/AGKhalil/Cellphone_Robot/wiki/NavigationService)
     - [LocationHelper](https://github.com/AGKhalil/Cellphone_Robot/wiki/LocationHelper)
     - [DataParser](https://github.com/AGKhalil/Cellphone_Robot/wiki/DataParser)
+    - [Slack Service](https://github.com/AGKhalil/Cellphone_Robot/wiki/slack)    
+    - [Natual language Process](https://github.com/AGKhalil/Cellphone_Robot/wiki/NLP)
+    - [Language Processing](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
