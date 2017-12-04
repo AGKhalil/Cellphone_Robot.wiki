@@ -27,9 +27,11 @@ dependencies {
 #### Parameters
 * `slackToken:String` is where you store your slack bot token. Check [here]() to 
 get your token.
-* `mWebApiClient:SlackWebApiClient`  
-* `webSocketUrl`
-* `mRtmClient:SlackRealTimeMessagingClient`
+* `mWebApiClient:SlackWebApiClient`  is Slack api client.
+* `webSocketUrl` is socket URL.
+* `mRtmClient:SlackRealTimeMessagingClient` is Slack messageing 
+client.
+
 The Java usage is replicated from the slack project as below.
 ```java
 final String slackToken = mSharedPref.getString("slack_token", "");
@@ -88,6 +90,30 @@ mRtmClient.connect();
 
 * `onCreate()` is where you initiate your slack messaging client and 
 register your listener in yout `SlackRealTimeMessagingClient` to all kinds of message types. You are able 
-to extract information received.
+to extract information received. A sample Kotlin listener is shown below.
+```Kotlin
+ mRtmClient!!.addListener(Event.HELLO, object : EventListener {
+                override fun onMessage(message: JsonNode) {
+                    val authentication = mWebApiClient!!.auth()
+                    val mBotId = authentication.user_id
+                    System.out.println("User id: " + mBotId)
+                    System.out.println("Team name: " + authentication.team)
+                    System.out.println("User name: " + authentication.user)
+                }
+            })
+```
 
 * `onStartCommand(intent: Intent?, flags: Int, startId: Int)`
+This function would be called to send messages to a certain channel when you do the following in another service
+or activity. 
+```Kotlin
+// Kotlin
+val i = Intent(this, SlackService::class.java)
+        i.putExtra("msg", msg)
+        i.putExtra("channelID", channel)
+        Log.d(CentralHub.TAG,"Send to slack"+ msg)
+        startService(i)
+```
+    - `msg` is the `String` message you would like to send and 
+    `channel` is the channel ID where the message will be delivered.
+    
