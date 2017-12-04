@@ -2,7 +2,7 @@
 This script provides a service class which could receive messages 
 and send messages on Slack in the background. This class is written
 in Kotlin.
-Make sure you add the following line to your `bu.ild.gradle`. The slack project 
+Make sure you add the following line to your `build.gradle`. The slack project 
 can be found [here](https://github.com/pschroen/slack-api-android).
 
 
