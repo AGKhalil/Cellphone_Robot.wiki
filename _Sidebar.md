@@ -1,5 +1,5 @@
 Wiki
-- [myRobot Code Structure](https://github.com/AGKhalil/Cellphone_Robot/wiki/myRobot-Code-Structure)
+- [Home](https://github.com/AGKhalil/Cellphone_Robot/wiki/Home)
     - [Code Setup](https://github.com/AGKhalil/Cellphone_Robot/wiki/Code-Setup)
     - [TaskActivity](https://github.com/AGKhalil/Cellphone_Robot/wiki/TaskActivity)
     - [IncomingSms](https://github.com/AGKhalil/Cellphone_Robot/wiki/IncomingSms)
