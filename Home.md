@@ -1,15 +1,4 @@
-myRobot is comprised of 14 classes, which work together in tandem to achieve full functionality for the app. The flow chart shown in Figure 1 provides an overview of how the classes interact with one another and the lifecycle of the app. 
-
-When an SMS is received, the code is triggered to start navigating. The SMS should include a location’s name, which could be a building, a street, etc. The robot will use this SMS to file a request to Google Directions API obtaining a navigation route from the robot’s current GPS location to the destination. The route returned by Google is converted to an array of Location points. The robot takes the next point from its location, finds its bearing to that point, and then reacts accordingly. Based on the bearing, the robot would rotate clockwise, anticlockwise, or move forwards. To allow the robot to obtain its location and provide accurate results, this entire cycle occurs every four seconds. In the future, this cycle will be optimized and the NavigationService will be called more frequently to allow the robot to move seamlessly.
-
-In this segment of the wiki, each class will be described as well as the methods within. Code snippets will be shown and explained; however, although these snippets are enough to guide the reader into replicating the app from scratch, it is recommended to also look at the original code itself. Furthermore, before proceeding any further with the report it is highly recommended to look at the code flow chart in Figure 1, because even though each class is individually explained, the overall interaction between the classes is only fully understood through the flowchart.
-
-<p align="center">
-<img src="https://github.com/AGKhalil/Cellphone_Robot/blob/master/wiki_images/myRobot/CodeFlowChart.png">
-</p>
-<p align="center">
-Figure 1: myRobot flowchart
-</p>
+In this wiki you will find documentation for each major class/activity/service in the project. The idea is to provide a good understanding of the code flow and how everything interacts with one another. Please read the README for a guide on how to setup the project and use it. Furthermore, the code itself is heavily commented providing further insight into our work.
 
 # Code Structure
 ## [Code Setup]
