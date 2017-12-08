@@ -32,6 +32,9 @@ This method initializes the ROS nodes of Talker and Listener.
 #### `publishOnStart()`
 Publishes the message "f" on the talker node to initialize the robot with going "freestyle".
 
+#### `publishToAbort()`
+Publishes an abort message to ROS to stop the robot from moving.
+
 #### `onCameraViewStarted(int width, int height)`
 Here all the Mat variables are initialized with the appropriate sizes and color channels. This method is immediately called once a stream of images starts coming in through `javaCameraView`.
 - Parameters:
