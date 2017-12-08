@@ -2,7 +2,6 @@ Wiki
 - [Home](https://github.com/AGKhalil/Cellphone_Robot/wiki/Home)
 - [CentralHub](https://github.com/AGKhalil/Cellphone_Robot/wiki/CentralHub)
 - [CommunicationOut](https://github.com/AGKhalil/Cellphone_Robot/wiki/CommunicationOut)
-- [IncomingSms](https://github.com/AGKhalil/Cellphone_Robot/wiki/IncomingSms)
 - [language](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
 - [RobotController](https://github.com/AGKhalil/Cellphone_Robot/wiki/RobotController)
 - [Talker](https://github.com/AGKhalil/Cellphone_Robot/wiki/Talker)
@@ -10,3 +9,4 @@ Wiki
 - [Slack Service](https://github.com/AGKhalil/Cellphone_Robot/wiki/slack)    
 - [Natual language Process](https://github.com/AGKhalil/Cellphone_Robot/wiki/NLP)
 - [Language Processing](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
+- [SMSComIn](https://github.com/AGKhalil/Cellphone_Robot/wiki/SMSComIn)
