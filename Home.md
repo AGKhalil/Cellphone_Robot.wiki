@@ -3,6 +3,19 @@ In this wiki you will find documentation for each major class/activity/service i
 # User Guide
 Check [here](https://github.com/AGKhalil/Cellphone_Robot/blob/master/README.md) for an overview of this project and how to use it.
 
+# Documentation
+Here is the code documentation. For further infmoration check the code itself which incorporates extensive commenting.
+* [CentralHub](https://github.com/AGKhalil/Cellphone_Robot/wiki/CentralHub)
+* [CommunicationOut](https://github.com/AGKhalil/Cellphone_Robot/wiki/CommunicationOut)
+* [language](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
+* [RobotController](https://github.com/AGKhalil/Cellphone_Robot/wiki/RobotController)
+* [Talker](https://github.com/AGKhalil/Cellphone_Robot/wiki/Talker)
+* [Listener](https://github.com/AGKhalil/Cellphone_Robot/wiki/Listener)
+* [Slack Service](https://github.com/AGKhalil/Cellphone_Robot/wiki/slack)    
+* [Natural language Process](https://github.com/AGKhalil/Cellphone_Robot/wiki/NLP)
+* [Language Processing](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
+* [SMSComIn](https://github.com/AGKhalil/Cellphone_Robot/wiki/SMSComIn)
+
 # External Software & Open Source Code Used
 * [Android Studio](https://developer.android.com/studio/index.html) - the IDE used for developing this Android project.
 * [OpenCV](https://opencv.org/platforms/android/) - the image processing tool used in our code.
