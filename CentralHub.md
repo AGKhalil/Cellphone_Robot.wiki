@@ -11,10 +11,9 @@ This method sets up the app's layout view. Furthermore, within it, the RobotCont
 This function sends the typed or spoken command to the NLP.
 
 #### `private val NLPReceiver = object : BroadcastReceiver()`
-// TODO
+This is a local broadcast receiver receiving results from Natural Language Process service.
 
 #### `private fun startRobotController(action: String, actionParameter: String,platform: String)`
 // TODO
 
-#### `companion object`
-This is merely an object of the activity's TAG name for debugging purposes.
+
