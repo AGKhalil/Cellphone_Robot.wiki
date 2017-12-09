@@ -3,5 +3,9 @@ In this wiki you will find documentation for each major class/activity/service i
 # User Guide
 Check [here](https://github.com/AGKhalil/Cellphone_Robot/blob/master/README.md) for an overview of this project and how to use it.
 
-# External Software
-* [Android Studio](https://developer.android.com/studio/index.html) - is the IDE used for developing this Android project.
+# External Software & Open Source Code Used
+* [Android Studio](https://developer.android.com/studio/index.html) - the IDE used for developing this Android project.
+* [OpenCV](https://opencv.org/platforms/android/) - the image processing tool used in our code.
+* [Dialogflow](https://github.com/dialogflow/dialogflow-android-client/blob/master/README.md) - for Natural Language Processing.
+* [Twitter](https://apps.twitter.com) - access to Twitter.
+* [Slack](https://api.slack.com/bot-users) - access to Slack.
