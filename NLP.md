@@ -17,7 +17,7 @@ the connection between android application and the server.
 #### `override fun onStartCommand(intent: Intent?, flags: Int, startId: Int):Int` 
 - Parameters:
     - intent(Intent): This intent consists of message and the receiver
-    of the message. For clarification, `phonenumber` could be a cellphone
+    of the message. For clarification, `contact` could be a cellphone
     number or a slack channel ID.
         ```Kotlin
         //This is for sending message to the NLP service in other
