@@ -7,13 +7,16 @@ This class is written entirely in Kotlin.
 #### `onCreate()`
 This method sets up the app's layout view. Furthermore, within it, the RobotController activity intent is declared. This method also checks for the presence of all the necessary permissions for the app to function without fail. To listen for any broadcasts from the NLP, the receiver is set up here.
 
-#### `fun mockSend(view: View){`
+#### `fun mockSend(view: View)`
 This function sends the typed or spoken command to the NLP.
 
 #### `private val NLPReceiver = object : BroadcastReceiver()`
 This is a local broadcast receiver receiving results from Natural Language Process service.
 
-#### `private fun startRobotController(action: String, actionParameter: String,platform: String)`
-// TODO
+#### `private fun startRobotController(action: String, contact: String)`
+This function is for starting a robot controlling activity corresponding to intent "walk".
+* Parameters:
+    * `action`: the name of the action return from NLP server
+    * `contact`: the contact info where the messages will be delivered
 
 
