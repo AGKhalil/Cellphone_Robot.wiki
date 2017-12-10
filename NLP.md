@@ -4,6 +4,12 @@ For detailed explanation for Dialogflow, please click [here](https://github.com/
 The following only deals with the self-defined Dialogflow service using
 Kotlin.
 
+You should put your access token into the `app\src\main\res\values\string.xml`
+```
+    <string name="NLP_key">****</string>
+
+```
+
 ## `class NaturalLanguageProcessService : Service()`
 
 #### `OnCreate`
