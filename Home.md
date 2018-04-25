@@ -5,7 +5,7 @@ In this wiki you will find documentation for each major class/activity/service i
 
 # User Guide
 - Check [here](https://github.com/AGKhalil/Cellphone_Robot/blob/master/README.md) for an overview of this project and how to use it.
-- Check [here](https://github.com/wang3303/ros_cellphonerobot) for the ROS project we created to work with this project. 
+- Check [here](https://github.com/wang3303/delivery_bot) for the ROS project we created to work with this project. 
 
 # Documentation
 Here is the code documentation. For further infmoration check the code itself which incorporates extensive commenting.
