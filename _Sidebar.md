@@ -9,4 +9,3 @@ Wiki
 - [Slack Service](https://github.com/AGKhalil/Cellphone_Robot/wiki/slack)    
 - [Natural language Process](https://github.com/AGKhalil/Cellphone_Robot/wiki/NLP)
 - [Language Processing](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
-- [SMSComIn](https://github.com/AGKhalil/Cellphone_Robot/wiki/SMSComIn)
