@@ -15,7 +15,8 @@ This is a method implemented by `CameraFragmentResultListener`, it is called imm
 #### `public void onVideoRecorded(String filePath)`
 A similar function to `onPhotoTaken()`, although only triggered when a video is recorded. This method is not used in this project scope, but is present due to the `CameraFragmentResultListener` implementation.
 
-#### `postToTwitter(String filePath)`
-This method posts an image to Twitter coupled with a caption. The process of uploading the image is done asynchronously in `doInBackground()`.
+#### `postToSlack(String filepath, String channel)`
+This method posts an image to Slack with a caption.
 - Parameters:
     - `String filePath`: the image's file address for retrieval. 
+    - `String channel`: Slack channel to post on.
