@@ -4,18 +4,18 @@ This activity is written entirely in Java.
 
 #### Public Parameters
 As this activity contains the manipulation of many public parameters, they will be mentioned here to avoid redundancy.
-- TextView botState: Robot status TextView
-- TextView movebase: Robot status TextView
-- Button compButton: Job completion button
-- Button cancelButton: Job cancellation button
-- String IP: ROS_MASTER_URI
-- private Context context: Activity context
-- TalkBot talkerNode = new TalkBot(this): Talker instance used to publish commands.
-- private static final String TAG: Log tag name.
-- String contact: Contact ID
-- String recipient: Recipient ID
-- private String room: Location
-- private String target: Contact name
+- `TextView botState`: Robot status TextView
+- `TextView movebase`: Robot status TextView
+- `Button compButton`: Job completion button
+- `Button cancelButton`: Job cancellation button
+- `String IP`: ROS_MASTER_URI
+- `private Context context`: Activity context
+- `TalkBot talkerNode`: Talker instance used to publish commands.
+- `private static final String TAG`: Log tag name.
+- `String contact`: Contact ID
+- `String recipient`: Recipient ID
+- `private String room`: Location
+- `private String target`: Contact name
 
 #### `startMasterChooser()`
 This method establishes the connection with the ROS network. 
