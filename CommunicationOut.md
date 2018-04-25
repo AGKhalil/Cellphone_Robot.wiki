@@ -10,7 +10,7 @@ This method uses the camera fragment to obtain an image. The image is saved to f
 This is a method implemented by `CameraFragmentResultListener`, it is called immediately once a picture is captured on a camera fragment. This method calls `postToTwitter()` and sends to it the image's file path. Furthermore, this method creates an intent for `CentralHub` and starts it after a delay of 3 seconds. The delay allows the app enough time to upload the image prior to returning to the app's main activity.
 - Parameters:
     - `byte[] bytes`: this contains the image information.
-    - `String filepath`: this contains the image's file address and is sent to `postToTwitter()`.
+    - `String filepath`: this contains the image's file address and is sent to `postToSlack()`.
 
 #### `public void onVideoRecorded(String filePath)`
 A similar function to `onPhotoTaken()`, although only triggered when a video is recorded. This method is not used in this project scope, but is present due to the `CameraFragmentResultListener` implementation.
