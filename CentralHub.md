@@ -13,8 +13,8 @@ This function sends the typed or spoken command to the NLP.
 #### `private val NLPReceiver = object : BroadcastReceiver()`
 This is a local broadcast receiver receiving results from Natural Language Process service.
 
-#### `private fun startRobotController(action: String, contact: String)`
-This function is for starting a robot controlling activity corresponding to intent "walk".
+#### `private fun startDeliveryBot(action: String, contact: String)`
+This function is for starting a robot controlling activity corresponding to intent "pickup".
 * Parameters:
     * `action`: the name of the action return from NLP server
     * `contact`: the contact info where the messages will be delivered
