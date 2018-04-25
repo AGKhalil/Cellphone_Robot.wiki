@@ -12,13 +12,12 @@ Here is the code documentation. For further infmoration check the code itself wh
 * [CentralHub](https://github.com/AGKhalil/Cellphone_Robot/wiki/CentralHub)
 * [CommunicationOut](https://github.com/AGKhalil/Cellphone_Robot/wiki/CommunicationOut)
 * [language](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
-* [RobotController](https://github.com/AGKhalil/Cellphone_Robot/wiki/RobotController)
-* [Talker](https://github.com/AGKhalil/Cellphone_Robot/wiki/Talker)
-* [Listener](https://github.com/AGKhalil/Cellphone_Robot/wiki/Listener)
+* [DeliveryBot](https://github.com/AGKhalil/Cellphone_Robot/wiki/DeliveryBot)
+* [TalkBot](https://github.com/AGKhalil/Cellphone_Robot/wiki/TalkBot)
+* [LisBot](https://github.com/AGKhalil/Cellphone_Robot/wiki/LisBot)
 * [Slack Service](https://github.com/AGKhalil/Cellphone_Robot/wiki/slack)    
 * [Natural language Process](https://github.com/AGKhalil/Cellphone_Robot/wiki/NLP)
 * [Language Processing](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
-* [SMSComIn](https://github.com/AGKhalil/Cellphone_Robot/wiki/SMSComIn)
 
 # External Software & Open Source Code Used
 * [Android Studio](https://developer.android.com/studio/index.html) - the IDE used for developing this Android project.
