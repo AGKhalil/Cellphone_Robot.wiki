@@ -4,7 +4,7 @@ Wiki
 - [CommunicationOut](https://github.com/AGKhalil/Cellphone_Robot/wiki/CommunicationOut)
 - [language](https://github.com/AGKhalil/Cellphone_Robot/wiki/language)
 - [DeliveryBot](https://github.com/AGKhalil/Cellphone_Robot/wiki/DeliveryBot)
-- [Talker](https://github.com/AGKhalil/Cellphone_Robot/wiki/Talker)
+- [TalkerBot](https://github.com/AGKhalil/Cellphone_Robot/wiki/TalkerBot)
 - [Listener](https://github.com/AGKhalil/Cellphone_Robot/wiki/Listener)
 - [Slack Service](https://github.com/AGKhalil/Cellphone_Robot/wiki/slack)    
 - [Natural language Process](https://github.com/AGKhalil/Cellphone_Robot/wiki/NLP)
